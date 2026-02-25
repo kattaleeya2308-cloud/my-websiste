@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Home</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+}
+
+/* เมนู */
+.navbar{
+    position:fixed;
+    width:100%;
+    top:0;
+    text-align:center;
+    padding:20px;
+    background: rgba(0,0,0,0.6);
+    z-index:1000;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-size:18px;
+}
+
+.navbar a:hover{
+    color:orange;
+}
+
+/* รูปพื้นหลังเต็มจอ */
+.hero{
+    height:100vh;
+    background-image:url("images/hero.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+/* ตัวหนังสือ */
+.hero h1{
+    font-size:60px;
+    letter-spacing:3px;
+    margin:0;
+}
+
+.hero p{
+    font-size:22px;
+    margin-top:15px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background-color: #a855f7;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #9333ea;
+}
+
+.btn {
+    background-color: black;
+    color: white !important;
+    padding: 12px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    display: inline-block;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="navbar">
+    <a href="index.html">Home</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="about.html">About</a>
+	<a href="pricing.html">Pricing</a>
+    <a href="contact.html">Contact</a>
+</div>
+
+<div class="hero">
+    <div>
+        <h1>Hi, I'm Katlaya</h1>
+        <p>Web Design & Development</p>
+		<a href="portfolio.html" class="btn">View Portfolio</a>
+     </div>
+</div>
+
+</body>
+</html>
+
+<footer>
+    <p>© 2026 Katleeya Studio</p>
+</footer>

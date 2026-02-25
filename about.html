@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>About Me</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+}
+
+/* เมนู */
+.navbar{
+    background-color: rgba(0,0,0,0.7);
+    padding:15px;
+    text-align:center;
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-size:18px;
+}
+
+.navbar a:hover{
+    color:orange;
+}
+
+/* รูปด้านบน */
+.hero{
+    position:relative;
+    margin-top:60px;
+}
+
+.hero img{
+    width:100%;
+    height:450px;
+    object-fit:cover;
+    display:block;
+    filter: brightness(70%);
+}
+
+/* ตัวหนังสือลอยบนรูป */
+.hero-text{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    color:white;
+    text-align:center;
+}
+
+.hero-text h1{
+    font-size:48px;
+    letter-spacing:3px;
+    margin:0;
+}
+
+.hero-text p{
+    font-size:20px;
+    margin-top:10px;
+}
+
+/* เนื้อหาด้านล่าง */
+.content{
+    padding:60px 20px;
+    text-align:center;
+    background-color:#f5f5f5;
+}
+
+.content p{
+    max-width:700px;
+    margin:auto;
+    font-size:18px;
+    line-height:1.8;
+    color:#555;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="navbar">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+</div>
+
+<div class="hero">
+    <img src="images/image4.jpg">
+
+    <div class="hero-text">
+        <h1>Katlaya</h1>
+        <p>HTML & CSS Design</p>
+    </div>
+</div>
+
+<div class="content">
+    <p>
+    ฉันเป็นนักศึกษาที่มีความสนใจด้านการออกแบบและการพัฒนาเว็บไซต์
+    มีความตั้งใจพัฒนาตัวเอง และเรียนรู้สิ่งใหม่ ๆ อยู่เสมอ
+    </p>
+</div>
+
+</body>
+</html>
+
+<footer>
+    <p>© 2026 Katleeya Studio</p>
+</footer>
